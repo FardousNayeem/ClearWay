@@ -7,6 +7,23 @@ day against what happened. Every data source is open.
 
 FastAPI + PostgreSQL + scikit-learn behind a statically generated Next.js site.
 
+## Screenshots
+
+<img src="docs/screenshots/home.webp" alt="Current air quality for Dhaka with the best hours to go outside" width="100%">
+
+*Current air quality for Dhaka with the best hours to go outside*
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/sensitive-groups.webp" alt="Lahore with the stricter threshold for asthma or heart conditions" width="100%"><br>Lahore with the stricter threshold for asthma or heart conditions</td>
+    <td width="50%"><img src="docs/screenshots/forecast.webp" alt="24-hour PM2.5 forecast chart for Berlin" width="100%"><br>24-hour PM2.5 forecast chart for Berlin</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/stations-map.webp" alt="Monitoring stations map, with a fallback to the model when none are near" width="100%"><br>Monitoring stations map, with a fallback to the model when none are near</td>
+    <td width="50%"><img src="docs/screenshots/city-search.webp" alt="City search with country and population hints" width="100%"><br>City search with country and population hints</td>
+  </tr>
+</table>
+
 
 ## The question it answers
 
